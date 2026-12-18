@@ -32,6 +32,11 @@ proposal is not a WG-approved commitment, priority, delivery date, or assignment
 The Project is not yet launched; existing issue discussions remain the starting
 point.
 
+Follow the [issue structure and lifecycle tutorial](ROADMAP.md#how-issues-are-structured-created-and-moved)
+for the single title prefix (Monthly, Quarterly, Now, Next, or Future), creating
+or reusing issues, recording planning decisions, and completing recurring cycles.
+New proposals default to `[Future]`; a horizon is not a delivery commitment.
+
 Describe the audience, problem, scope and non-goals, useful output, completion
 criteria, dependencies, review needs, and next action. Reuse matching issues
 without overwriting their authors' scope or removing existing assignees. A parent

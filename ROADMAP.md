@@ -6,7 +6,7 @@ Horizons and potential owners are suggestions, not WG commitments or assignments
 Published for review in a personal fork, not as an official WG roadmap.
 No live Project exists for this pilot; upstream adoption requires WG review.
 
-**Horizon:** 🟢 **Now** = suggested first focus · 🟡 **Next** = following priorities · 🔵 **Future** = backlog, not a promise.
+**Horizon:** 🟢 **Now** = suggested first focus · 🟡 **Next** = following priorities · 🔵 **Future** = backlog, not a promise. **Monthly** and **Quarterly** identify recurring work; see the [issue workflow](#how-issues-are-structured-created-and-moved).
 **Status:** 💡 Proposal · 🔁 Recurring/maintenance · 📝 Source reports delivery; publication/completion not independently verified.
 **Owners:** Awareness = GCP Awareness SIG; Main WG includes former Standards SIG work.
 Forums are potential coordinating leads; individual coordinators are **Unassigned** unless an existing assignee is explicitly noted. APAC and Office Hours can contribute feedback without becoming assigned owners.
@@ -50,6 +50,96 @@ Forums are potential coordinating leads; individual coordinators are **Unassigne
 | 🔵 Future | **Guidance reach/impact measurement:** assess the Compliance Relay proposal and agree whether a bounded study is useful. | 💡 Proposal | Unassigned; Main WG to triage | 💬 [#126](https://github.com/ossf/wg-globalcyberpolicy/issues/126) | [Current Issues/PRs] |
 | — | **OpenChain/OpenSSF alignment whitepaper:** verify the existing publication and review any separately scoped evidence-quality follow-up. | 📝 Previous Roadmap reports delivered | Awareness; follow-up coordinator unassigned | Related 💬 [#118](https://github.com/ossf/wg-globalcyberpolicy/issues/118), not the original delivery record | Previous Roadmap; [Current Issues/PRs] |
 
+## How issues are structured, created, and moved
+
+Issue workflow updated 18 December 2026. This convention applies to roadmap
+issues in this fork; upstream adoption still requires WG review. The table above
+remains the November source snapshot, not a refreshed record of issue status.
+
+### 1. Choose one title prefix
+
+Use `[Horizon] Short, useful outcome`, with exactly one of these prefixes:
+
+| Prefix | Use it for | Example |
+| --- | --- | --- |
+| `[Monthly]` | A bounded monthly cycle of recurring activity. | `[Monthly] Community Q&A - January 2027` |
+| `[Quarterly]` | A bounded quarterly cycle of review, planning, or delivery. | `[Quarterly] CRA resource review - Q4 2026` |
+| `[Now]` | Current suggested focus; not automatically started or assigned. | `[Now] Manufacturer engagement whitepaper` |
+| `[Next]` | Follow-up work pending capacity, dependencies, or agreement. | `[Next] Upstream First executive deck` |
+| `[Future]` | Backlog or an unprioritized proposal, without a delivery promise. | `[Future] Explore a hosted data API for SMEs` |
+
+Monthly and Quarterly express **cadence**, not relative priority. Do not stack
+prefixes such as `[Now][Quarterly]`. A one-off deliverable within a recurring
+programme can have its own linked Now/Next/Future issue. Keep the reporting period
+in recurring titles; do not roll dates forward automatically. Use Monthly only
+when that tracking cadence is agreed, not simply because a programme meets monthly.
+
+The title is the authoritative horizon: do not duplicate it in labels or a
+Project field. If the body or this table repeats the horizon, keep it consistent
+when updating that record. Horizon changes are not deadlines or WG commitments.
+Quarterly milestones are optional target delivery windows, used only with a
+willing coordinator and an agreed realistic target; a quarterly review is not a
+promise to finish every item that quarter.
+
+### 2. Create or reuse an issue
+
+Search issues, PRs, and published resources first, including closed records. Add
+to a matching issue instead of duplicating it. Otherwise use the
+[roadmap proposal form](.github/ISSUE_TEMPLATE/roadmap-proposal.yml), which starts
+with `[Future]`. Replace the default only when another horizon is justified.
+Describe these six sections:
+
+- **Summary, audience, and intended outcome:** who benefits and what changes.
+- **Scope and non-goals:** a bounded output and what it excludes.
+- **Completion criteria and publication:** reviewable checkboxes, publication
+  destination, and evidence needed to accept the result.
+- **Related work, dependencies, and references:** link existing records and
+  distinguish dependencies from merely related work.
+- **Coordination and help needed:** a potential SIG/forum, a willing individual
+  coordinator or Unassigned, and the contributions/reviews needed.
+- **Next action and open questions:** one concrete next step and pending decisions.
+
+Labels describe workstream, audience, topic, type, or help needed, not horizon.
+A SIG label is not an individual's commitment. Assign people only with consent.
+Keep private meeting material out of public issues unless cleared for publication.
+
+### 3. Discuss and move work
+
+Use issue comments for discussion and decisions, and linked PRs for draft wording.
+After a planning decision, edit the existing issue title rather than opening a
+replacement: Future -> Next when scope/value are clear; Next -> Now when it
+becomes current focus. Moves can skip a step or go backwards when circumstances
+change. Record the reason, dependencies, willing coordinator (or lack of one),
+and next action in a comment. Keep any repeated body/table horizon in sync.
+
+Track execution separately in the body or comments: Proposal, In progress,
+Blocked (with reason), or In review. Now alone does not mean In progress; starting
+work needs a willing coordinator and a concrete next action. Agreed recurring
+work uses Monthly or Quarterly instead of a priority prefix. Changing cadence
+needs an explicit decision, not an automatic move through the priority sequence.
+
+### 4. Complete or renew an issue
+
+Check the acceptance criteria and link the reviewed publication, delivered
+activity, or agreed no-change outcome before closing as completed. A draft merge
+alone is insufficient. Record duplicates, superseded proposals, and decisions
+not to proceed separately; do not present them as delivered work. Keep the last
+horizon prefix on closed issues: Done is a state, not a sixth horizon.
+
+For a recurring cycle, record outcomes, link a new issue for the next agreed
+period, and close the old cycle when its criteria are met. Carry unfinished work
+forward explicitly with links; do not silently reset checkboxes or rewrite the
+old reporting period. Recurrence is manual, not scheduled automation.
+
+### 5. Find and review work
+
+In the Issues tab, try `is:issue is:open in:title "[Now]"` or
+`is:issue is:open in:title "[Quarterly]"`, then filter by a SIG or audience label.
+At planning reviews, check unassigned and blocked items, reconsider horizons,
+and update the concise roadmap through a PR. Leave uncertain work without a
+quarterly milestone. Follow the existing governance and review process; this
+tutorial grants no new decision-making authority.
+
 ## Sources and upkeep
 
 - **Prague feedback:** rechartering proposals and Q4 2026/2027 follow-up ideas; overlaps are consolidated, not extra commitments.
@@ -62,6 +152,5 @@ create new issues only for agreed gaps. Links marked **related** are not scope
 mergers. Update horizons/owners after WG agreement. Mark **Done** only with
 accepted criteria and linked publication/activity evidence, not merely a merge.
 Follow the [contribution workflow](CONTRIBUTING.md) for reviews and decisions.
-The [earlier detailed mockup](ROADMAP-PREVIEW.md) is historical, not a second tracker.
 
 [Current Issues/PRs]: https://github.com/ossf/wg-globalcyberpolicy/issues

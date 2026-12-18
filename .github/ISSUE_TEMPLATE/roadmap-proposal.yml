@@ -1,6 +1,6 @@
 name: Roadmap proposal
 description: Propose guidance, learning materials, a publication, or another useful outcome.
-title: "[Proposal]: "
+title: "[Future] "
 body:
   - type: markdown
     attributes:
@@ -9,6 +9,10 @@ body:
         Proposals are not commitments or assignments. Writing, review, examples,
         translation, and regional expertise are welcome; no code is required.
         Include only information cleared for public sharing.
+        Start the title with exactly one horizon: [Monthly], [Quarterly], [Now],
+        [Next], or [Future]. Keep [Future] for an unprioritized proposal.
+        Monthly/Quarterly describe agreed recurring cycles, not delivery promises.
+        Add the period to recurring titles and keep any body horizon consistent.
   - type: textarea
     id: audience-and-outcome
     attributes:
